@@ -10,7 +10,7 @@
     "check": "node assets/deobfuscated/test.js"
   },
   "dependencies": {
-    "jasmine": "3.5.0"
+    "jasmine": "3.6.1"
   },
   "author": "",
   "license": "ISC"
